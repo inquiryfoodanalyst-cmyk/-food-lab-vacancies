@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-19T11:38:34.529075+00:00",
-  "count": 123,
+  "generated_at": "2026-12-19T16:40:24.615995+00:00",
+  "count": 122,
   "items": [
+    {
+      "title": "Openings currently listed — NIFTEM",
+      "link": "https://niftem.ac.in/career/jobs?tab=openings",
+      "source": "NIFTEM",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:26 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — CFTRI (CSIR)",
+      "link": "https://recruitment.cftri.res.in/",
+      "source": "CFTRI (CSIR)",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:23 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — NDDB",
+      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
+      "source": "NDDB",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:19 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — APEDA",
+      "link": "https://apeda.gov.in/recruitment-appointment",
+      "source": "APEDA",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:12 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — MPEDA",
+      "link": "https://mpeda.gov.in/?page_id=1155",
+      "source": "MPEDA",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:09 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Tea Board India",
+      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
+      "source": "Tea Board India",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:06 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Spices Board India",
+      "link": "https://www.indianspices.com/opportunities.html",
+      "source": "Spices Board India",
+      "category": "Govt Jobs",
+      "published": "Sat, 19 Dec 2026 16:38:04 GMT",
+      "location": "India"
+    },
     {
       "title": "Quality Assurance Officer Lab Full Time Goa More Details — Envirocarelabs",
       "link": "https://envirocarelabs.com/open-positions/",
@@ -19,68 +75,12 @@
       "location": "Goa"
     },
     {
-      "title": "Openings currently listed — Bureau of Indian Standards (BIS)",
-      "link": "https://www.bis.gov.in/career-opportunities/?lang=en",
-      "source": "Bureau of Indian Standards (BIS)",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:40 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NIFTEM",
-      "link": "https://niftem.ac.in/career/jobs?tab=openings",
-      "source": "NIFTEM",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:35 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — CFTRI (CSIR)",
-      "link": "https://recruitment.cftri.res.in/",
-      "source": "CFTRI (CSIR)",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:32 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NDDB",
-      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
-      "source": "NDDB",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:28 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — APEDA",
-      "link": "https://apeda.gov.in/recruitment-appointment",
-      "source": "APEDA",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:21 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — MPEDA",
-      "link": "https://mpeda.gov.in/?page_id=1155",
-      "source": "MPEDA",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:18 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Tea Board India",
-      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
-      "source": "Tea Board India",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:15 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Spices Board India",
-      "link": "https://www.indianspices.com/opportunities.html",
-      "source": "Spices Board India",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 11:36:13 GMT",
-      "location": "India"
+      "title": "Azure DevOps Architect Job in Eurofins GSC IT DC at Bangalore",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNW9lSHJoX2pRRHU5a3BuRmVKOHhsTTlJS0oxYXVSXzRvZnVHcWVQaGJtR3B5UmNfNkJkLUNWbVBvaDg1OXZfSlhEZy1sdDhiT1pLYlR5eHVCUFlRRi1kWVBZRE1McHpkT1BnanVJRG9ya1U0SjNWZjVrWmZRS255VWNKZw?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Sat, 19 Dec 2026 10:45:46 GMT",
+      "location": "Bangalore"
     },
     {
       "title": "Azure Cloud IaC Lead Job in Eurofins GSC IT DC at Bangalore",
@@ -88,30 +88,6 @@
       "source": "shine.com",
       "category": "Job Portals",
       "published": "Sat, 19 Dec 2026 10:16:01 GMT",
-      "location": "Bangalore"
-    },
-    {
-      "title": "GSSSB Gujarat FSO Exam Date 2026, Check Exam Schedule and Latest Updates for 90 Posts",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkhQV3VrdWFkck5vY0QxVEJEV2hpYTR5WkxsbWo3MWRET2Foczl4UVFpUzNxMEUzZ2o2bkozSUc1SVllU2ZEbXJfS1UxSFNFa3owT3dwYnZCQVhCaldyTTRqNXozcEctbzMxdnF3YkhlZTJHZnVrV2Q5VFI3TzBhWmpORQ?oc=5",
-      "source": "Adda247",
-      "category": "Govt Jobs",
-      "published": "Sat, 19 Dec 2026 09:38:03 GMT",
-      "location": "Gujarat"
-    },
-    {
-      "title": "Azure SRE Lead Job in Eurofins at Bangalore",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03MmhhTnNoMUljTlA4R0dsVDJ0OTM2N1hQcUgyMmwtUTVBTnJadTRDZzBfdExEbFpicUJEbjhBb0hEeS14MkpJdmVHd3FXdlFFZXZlNk5YR3Rya0lLbUpQODljdjFBLVlXWFBN?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Sat, 19 Dec 2026 08:42:52 GMT",
-      "location": "Bangalore"
-    },
-    {
-      "title": "Azure CloudOps Architect Job in Eurofins GSC IT DC at Bangalore",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaU05NzZMS3BZS0hkN3pMUHVYWW15d2pNSlNSd2ExRGZPWWFEeXFkLVJDSmVlX2JLaEtoQ3pIVUJjTXdzMVpON05JcV91VlQzbjBJek9fZkhzR3ZrVEpzWURpYXRrZjBVU2lBN2xMUTd2bjdMYVRVbHByR2FoSnlTcjZlcEtqUQ?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Sat, 19 Dec 2026 08:31:09 GMT",
       "location": "Bangalore"
     },
     {
@@ -249,6 +225,14 @@
       "category": "Job Portals",
       "published": "Fri, 18 Dec 2026 10:01:05 GMT",
       "location": "India"
+    },
+    {
+      "title": "GSSSB Gujarat FSO Exam Date 2026, Check Exam Schedule and Latest Updates for 90 Posts",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkhQV3VrdWFkck5vY0QxVEJEV2hpYTR5WkxsbWo3MWRET2Foczl4UVFpUzNxMEUzZ2o2bkozSUc1SVllU2ZEbXJfS1UxSFNFa3owT3dwYnZCQVhCaldyTTRqNXozcEctbzMxdnF3YkhlZTJHZnVrV2Q5VFI3TzBhWmpORQ?oc=5",
+      "source": "Adda247",
+      "category": "Govt Jobs",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "location": "Gujarat"
     },
     {
       "title": "Bitumen Lab Engineer ( Civil ) Job in Test 2 Build at Andhra Pradesh",
@@ -435,6 +419,14 @@
       "location": "India"
     },
     {
+      "title": "National Institute for Smart Government (NISG) is hiring for the position : Consultant - Legal Location : Delhi Follow LEGALBOTS.IN : Law Jobs, Law Internships India -Draft, review, and maintain contracts, agreements, MoUs, undertakings, legal notices, and ot",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYzBNUi1DQmhiYkVHbHdpamdrQkg2Xy10Zy1DQ3pFa2VfTkIteFFaRmZHVkZLUjhGVTNNSDM2N0JmQ3NfX18xWnBYQnNVLWhadTV1OFJURUZvT0tKM0VQVXltVThfbkhoN25JQkczYXA3b3V1QjgyYmpBZDJCQ0t2WTBoMDVuZHRIT2F0ejBYTXVETmQ5Rm5uRHdhQ1paMUEtczNUVVVKR0t3NVAtWFlyZndmajVzdw?oc=5",
+      "source": "LinkedIn",
+      "category": "LinkedIn",
+      "published": "Mon, 14 Dec 2026 06:11:44 GMT",
+      "location": "Delhi"
+    },
+    {
       "title": "Openings currently listed — Fhhl",
       "link": "https://fhhl.in/",
       "source": "Fhhl",
@@ -486,14 +478,6 @@
       "title": "Techno-Commercial Manager – Single Point of Contact — Ashwamedh",
       "link": "https://ashwamedh.net/careers/",
       "source": "Ashwamedh",
-      "category": "Lab Career Pages",
-      "published": "Fri, 11 Dec 2026 05:28:50 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Simalab",
-      "link": "https://www.simalab.net/",
-      "source": "Simalab",
       "category": "Lab Career Pages",
       "published": "Fri, 11 Dec 2026 05:28:50 GMT",
       "location": "India"
@@ -648,6 +632,14 @@
       "source": "LinkedIn",
       "category": "LinkedIn",
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "location": "India"
+    },
+    {
+      "title": "392 Lab Attendant Jobs in India - Dec 2026>",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51d2hKQTlwbThueWNocVFnMnVQdC1xZXpYeGhiRjVMWWlhWl9SVWlvdkZvcWwwUTY4M2kzNFNQYmwtQjdkSGpnSC10czFka0dXaUZRREdYMC1ReVFvNVhIaUZqVm84SEVUc3pXNA?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Mon, 30 Nov 2026 20:45:40 GMT",
       "location": "India"
     },
     {
