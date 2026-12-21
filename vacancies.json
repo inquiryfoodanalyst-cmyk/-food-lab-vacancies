@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-21T04:25:10.745622+00:00",
-  "count": 132,
+  "generated_at": "2026-12-21T14:30:56.805176+00:00",
+  "count": 124,
   "items": [
+    {
+      "title": "Openings currently listed — Bureau of Indian Standards (BIS)",
+      "link": "https://www.bis.gov.in/career-opportunities/?lang=en",
+      "source": "Bureau of Indian Standards (BIS)",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:56 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — CFTRI (CSIR)",
+      "link": "https://recruitment.cftri.res.in/",
+      "source": "CFTRI (CSIR)",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:40 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — NDDB",
+      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
+      "source": "NDDB",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:36 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — APEDA",
+      "link": "https://apeda.gov.in/recruitment-appointment",
+      "source": "APEDA",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:27 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — MPEDA",
+      "link": "https://mpeda.gov.in/?page_id=1155",
+      "source": "MPEDA",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:24 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Tea Board India",
+      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
+      "source": "Tea Board India",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:21 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Spices Board India",
+      "link": "https://www.indianspices.com/opportunities.html",
+      "source": "Spices Board India",
+      "category": "Govt Jobs",
+      "published": "Mon, 21 Dec 2026 14:28:20 GMT",
+      "location": "India"
+    },
     {
       "title": "for the Management Trainee, Engineering trainees and Sales Officer Trainee Programs — Ltfoods",
       "link": "https://ltfoods.com/career",
@@ -123,68 +179,12 @@
       "location": "India"
     },
     {
-      "title": "Openings currently listed — Bureau of Indian Standards (BIS)",
-      "link": "https://www.bis.gov.in/career-opportunities/?lang=en",
-      "source": "Bureau of Indian Standards (BIS)",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:23:07 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NIFTEM",
-      "link": "https://niftem.ac.in/career/jobs?tab=openings",
-      "source": "NIFTEM",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:23:02 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — CFTRI (CSIR)",
-      "link": "https://recruitment.cftri.res.in/",
-      "source": "CFTRI (CSIR)",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:59 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NDDB",
-      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
-      "source": "NDDB",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:55 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — APEDA",
-      "link": "https://apeda.gov.in/recruitment-appointment",
-      "source": "APEDA",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:48 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — MPEDA",
-      "link": "https://mpeda.gov.in/?page_id=1155",
-      "source": "MPEDA",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:45 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Tea Board India",
-      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
-      "source": "Tea Board India",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:42 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Spices Board India",
-      "link": "https://www.indianspices.com/opportunities.html",
-      "source": "Spices Board India",
-      "category": "Govt Jobs",
-      "published": "Mon, 21 Dec 2026 04:22:41 GMT",
-      "location": "India"
+      "title": "Analyst Job in TUV SUD at Bangalore",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tbDlwXzZFMHVRTWJFTUIwNENpdmNqZ3A5cEctWWxqMk5WOVVCRWhuYmM0Wi1OcDl5SHNxUWZxa3kxX0hBR0dIajdTT2Nwd3diSU9lUFg5Yl8xa2ZYZ0dHbQ?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Mon, 21 Dec 2026 03:03:30 GMT",
+      "location": "Bangalore"
     },
     {
       "title": "DevOps Lead Job in Eurofins at Bangalore",
@@ -387,6 +387,14 @@
       "location": "India"
     },
     {
+      "title": "Page 10 - Food And Safety Manager Jobs In Mumbai - 1424 Food And Safety Manager Job Vacancies In Mumbai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jdEJ5SHRGcUhhWnZFbDhjeGZyc3MwSHI3amZrOGtjVTFSWndEODRCbENJZzhfblpIVTh5bW10VkNWRDZGTHNMdHdzcW1hYzBlQXctbmVSTzI5VGtCUDAxNnJnS2hPZk9vM01saG0tdHU0QQ?oc=5",
+      "source": "Naukri.com",
+      "category": "Job Portals",
+      "published": "Sun, 20 Dec 2026 20:38:26 GMT",
+      "location": "Mumbai"
+    },
+    {
       "title": "Medical Laboratory Technician jobs in Sangrur",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS01OamNOTnk1S2hnRmMwWGcza2NOaHJMUzdJRWFtTW5aZlA3UlozNUlGUnpaNGROZGwxeEcwVGVYTWJmc2p0VHd2WjZDVi1qN0pVYnlzcW0yemJzNTBmd3haa0JGcnpZMU9yajRXVUZmcXNJcW1zX3k0WGM5WGRWNVRrdkRyUm8?oc=5",
       "source": "shine.com",
@@ -459,43 +467,11 @@
       "location": "Mumbai"
     },
     {
-      "title": "Reposts by Shagun Gupta (@shagunrgupta)",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZVEFNX3lPdUpoRTB6bXJVSXFvZ1h0bWw3a282X2tVZnI3bmd0Z1NXU3h0TDZzcVhKLVVGRUxuRkJ5elN2T1BOU0Z3?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Sat, 19 Dec 2026 19:38:29 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Reposts by CSB-BTSSO BILASPUR (@BTSSOBilaspur)",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zNDJyQkliRWlUdUwzOHFHVUgweGpGOEJJbmdEUVNvcTlnZ2YzSzhSNjVPZFpvOEFJQ3ZLM19WQkxOX005UURNMTB2QQ?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Sat, 19 Dec 2026 18:50:00 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Food Testing jobs in Kadiri",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENVJUNTc3MjRjRzVnODJNV0ZxSmZFWjZXNGptVVZQdGJ6MlFXeTVIeDNWZVdRTXVHM3Uyc1dLNDBtYUc5LWVseUlwTnVGWkU0czczNGloUVIzTWR1RFlB?oc=5",
+      "title": "Food Testing jobs in Peravurani",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxaXNlVTE0X1UwVlpObkZ5eHBEbTJHV0k4VjdnbGZzNFBtc2dFcGNKYV8xbkd6d0tKZlFZc2xkbmFrNDUzOTB3QWQ1dmw2MDhxUDJvbkZYTmJHRWExRjBvNUJHT18?oc=5",
       "source": "Naukri.com",
       "category": "Job Portals",
-      "published": "Sat, 19 Dec 2026 18:01:01 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Reposts by The Crop Trust (@CropTrust)",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xbmNwWXMtOURhYTVGNDM5aEZQOS1qeHg4TmVrakFSQ0Y0c0ozNEhqckF0alFOTmNhU3UxRTdlbi1wSVVmWEE?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Sat, 19 Dec 2026 13:57:07 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Reposts by Sudhanshu Singh (@Sudhanshu_IRRI)",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44MThPeVZMZ1diZTlUMkJKSlhIekJXXzFUYWUxY042V01jdlBoQ0tEbE9pU2dabE93cklRTTM4TTUwNzNTZDFXSWdueUw?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Sat, 19 Dec 2026 12:37:45 GMT",
+      "published": "Sat, 19 Dec 2026 20:26:26 GMT",
       "location": "India"
     },
     {
@@ -531,12 +507,12 @@
       "location": "Ahmedabad"
     },
     {
-      "title": "Reposts by Indu Bhushan (@ibhushan)",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE55SWR4SmlKS3RzVHhDODY3Tjl3V01HNDk0WXdlZkV3LU9BS2o4RzJ2OWJaODgyaXg5b3hlMFdiLVJqQ1Rz?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Sat, 19 Dec 2026 00:13:04 GMT",
-      "location": "India"
+      "title": "Fermentation Technology jobs in Mangalore",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHRFWUdvZzA5Skt2RnBUTGoySlNXUjhkTXVSemhqb3VJY1I4djhJamZuRXpYWFF6c1oyVmZScWx1RVRpSV9ZMEdsUFNOend5dmsydVloVUFuTk0yUVRWa0EzaDRQRHE4VjluRmx5WkRYV2xYY2tEWTBxTVdxZXUwTEdn?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Sat, 19 Dec 2026 03:54:15 GMT",
+      "location": "Mangalore"
     },
     {
       "title": "Fresher Quality Control Microbiologist jobs in India",
@@ -609,6 +585,14 @@
       "category": "Job Portals",
       "published": "Thu, 17 Dec 2026 13:57:51 GMT",
       "location": "Hyderabad"
+    },
+    {
+      "title": "AltProtein.Jobs",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEMwcGV6UmFnclh0YXNfS2Zvb3NPcE4xZjJfLXpTbWFHZzRvQVB1MERNYWFQUjZLR3IzdVNmVzc4ZzVOSW9hRXBuOWRqLTBCTHRHNVVLTDJjbXdDLXRsbEZ5TkZxT0VDRWFCbEhCTEtjRWktR1lEbWFjcEFYZ2xaWDlQSEpxZ204YTNneWVjd05KMlFxZnU5dWxB?oc=5",
+      "source": "LinkedIn",
+      "category": "LinkedIn",
+      "published": "Thu, 17 Dec 2026 13:11:19 GMT",
+      "location": "India"
     },
     {
       "title": "Laboratory Technician at Eurofins — Des Moines, IA | LinkedIn Jobs",
@@ -729,14 +713,6 @@
       "category": "Job Portals",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT",
       "location": "Bangalore"
-    },
-    {
-      "title": "#IndiaUSTradeDeal | A landmark agreement that creates new opportunities, strengthens economic ties and opens fresh avenues for trade, investment and employment. A win for Indian businesses, exporters, farmers and workers, and a major step towards a st",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sSEJBLWdYek15VlY3N2VvT1JOMUVuUVRjTENhNDRKYkVJdTlWWUU4VG1fRUhsS0l1NmJwZ24xVTk0Q0pSbXRKZXBjeUdSZm11cHloTDVsVVdXaXRQTlZwTHd3?oc=5",
-      "source": "X",
-      "category": "Twitter / X",
-      "published": "Mon, 14 Dec 2026 22:46:13 GMT",
-      "location": "India"
     },
     {
       "title": "National Institute for Smart Government (NISG) is hiring for the position : Consultant - Legal Location : Delhi Follow LEGALBOTS.IN : Law Jobs, Law Internships India -Draft, review, and maintain contracts, agreements, MoUs, undertakings, legal notices, and ot",
@@ -899,14 +875,6 @@
       "location": "Mumbai"
     },
     {
-      "title": "━━━━━━━━━━━━━━━━━━━━━━ LS | CAREER OPPORTUNITIES INDIA OPERATIONS EXPANSION 2027 ━━━━━━━━━━━━━━━━━━━━━━ BUILD YOUR CAREER. HELP US BUILD A STRONGER RECRUITMENT NETWORK.",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2NhR3FjWTNMOGNmdUE0ZVdnX1hWTHFoeGg2OW5hNHFTVDVqSnlBY3VTZjh2Z3BlZGpzWGJ3TWhlc3Jyd0NIQTFpZWRMLUVZcVlERXlaR1dTNGZMeUVVR1hRcW9tNlBKMmptbXFGZXgzYVNIVy1Rd21BV1BtVGhNR2JXd1FBVnJGam1oRV9TcVdlMnpLVmFjOE5iTkx6ZXRhVFhYLXU5TnJlVHk4WGxPTTE3WEdCSmtLUkJLY01MS2tmRXNZbHc?oc=5",
-      "source": "LinkedIn",
-      "category": "LinkedIn",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "location": "India"
-    },
-    {
       "title": "Openings currently listed — Geochem",
       "link": "https://geochem.net.in/en/careers",
       "source": "Geochem",
@@ -931,28 +899,12 @@
       "location": "Chennai"
     },
     {
-      "title": "Quality Executive Job in Gustora Foods Private Limited at Jaipur",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeEkyajZIMC1qRGZVZGVLdFhpMnpsQkNoLXpwbUlmRFVmUTd4WlNuWjFDWGd2UGtmVE1QUWdqS1V5VldFVkZlT29acFRoMTFOejRXWUpyckg3aE1ubV9iUHlYRGk1QlhOVVhqb1pXQl9yNzdmaWdkMGpCWGswR29MSGc0d05DZU8tdnpn?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "location": "Jaipur"
-    },
-    {
       "title": "Lab Technician(Civil) Job in JCC Infra Developers Pvt Ltd at Gurugram",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGNQZFZoVHRBSnR6SmpfTmZDaUNZYnczUDNMLVI5TkdHcm11U3h0ZXIzMDJGYWljWVlzMXZwNVZONE1MVWJ5YjRwQjhpZHM4dnJGc3NmeU4zSHVyejRkN0VDTnF6UTFoQUlOeDhaSzZvN1I0VFRFRU84WHNsdkpONXNEbHg4OWxyb0ZUQQ?oc=5",
       "source": "shine.com",
       "category": "Job Portals",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
       "location": "Gurugram"
-    },
-    {
-      "title": "Talentzy, a Global Executive Search Firm, is Hiring for Multiple Product Roles! We're partnering with a leading consumer tech org. to hire product leaders who will shape the next generation of digital and connected experiences. ━━━━━━━━━━ 1. Associ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeno4cXBRWHNkNUdfeXJlS1Jpbl9FZmVyMXhFMk1ZX1RDeGxoRTJtLUJYOG9WbDVEN20xMUUzUWQ4U3BwNE9NSGhtWGx6VTJwbzFabFZfWXZPcnRvN3V0aC11eGdvNzZ5U2sxLVV6M1B4djVrVE0zQ25HTHJqSWpaanlpQjFOTTRUNmpmMnNwaU5IQ29VQ2pyMzZ5LUFKeDRpRU9aQTB5OUIwQ1pBM2hQd0lfNThpazFTLXc?oc=5",
-      "source": "LinkedIn",
-      "category": "LinkedIn",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "location": "India"
     },
     {
       "title": "📌 Position: Project Associate &#8211; 01 — Kiitincubator",
@@ -1041,22 +993,6 @@
       "category": "Job Portals",
       "published": "Mon, 23 Nov 2026 08:00:00 GMT",
       "location": "Raipur"
-    },
-    {
-      "title": "Technical Manager — Accuratelaboratory",
-      "link": "https://accuratelaboratory.in/career/",
-      "source": "Accuratelaboratory",
-      "category": "Lab Career Pages",
-      "published": "Sat, 21 Nov 2026 10:46:53 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Quality Manager — Accuratelaboratory",
-      "link": "https://accuratelaboratory.in/career/",
-      "source": "Accuratelaboratory",
-      "category": "Lab Career Pages",
-      "published": "Sat, 21 Nov 2026 10:46:53 GMT",
-      "location": "India"
     }
   ]
 }
