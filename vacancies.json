@@ -1,7 +1,95 @@
 {
-  "generated_at": "2027-01-02T05:10:24.974334+00:00",
+  "generated_at": "2027-01-02T13:12:15.757603+00:00",
   "count": 150,
   "items": [
+    {
+      "title": "Manager Lab — Hthlabs",
+      "link": "https://hthlabs.com/careers/",
+      "source": "Hthlabs",
+      "category": "Lab Career Pages",
+      "published": "Sat, 02 Jan 2027 13:12:15 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Sr. Analyst — Hthlabs",
+      "link": "https://hthlabs.com/careers/",
+      "source": "Hthlabs",
+      "category": "Lab Career Pages",
+      "published": "Sat, 02 Jan 2027 13:12:15 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Environment Chemist — Hthlabs",
+      "link": "https://hthlabs.com/careers/",
+      "source": "Hthlabs",
+      "category": "Lab Career Pages",
+      "published": "Sat, 02 Jan 2027 13:12:15 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Bureau of Indian Standards (BIS)",
+      "link": "https://www.bis.gov.in/career-opportunities/?lang=en",
+      "source": "Bureau of Indian Standards (BIS)",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:10:14 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — NIFTEM",
+      "link": "https://niftem.ac.in/career/jobs?tab=openings",
+      "source": "NIFTEM",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:10:08 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — CFTRI (CSIR)",
+      "link": "https://recruitment.cftri.res.in/",
+      "source": "CFTRI (CSIR)",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:10:06 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — NDDB",
+      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
+      "source": "NDDB",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:10:02 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — APEDA",
+      "link": "https://apeda.gov.in/recruitment-appointment",
+      "source": "APEDA",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:09:55 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — MPEDA",
+      "link": "https://mpeda.gov.in/?page_id=1155",
+      "source": "MPEDA",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:09:52 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Tea Board India",
+      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
+      "source": "Tea Board India",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:09:48 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Openings currently listed — Spices Board India",
+      "link": "https://www.indianspices.com/opportunities.html",
+      "source": "Spices Board India",
+      "category": "Govt Jobs",
+      "published": "Sat, 02 Jan 2027 13:09:46 GMT",
+      "location": "India"
+    },
     {
       "title": "Intern — Abctechnolab",
       "link": "https://abctechnolab.com/careers/",
@@ -22,22 +110,6 @@
       "title": "Openings currently listed — Srigomuki",
       "link": "https://srigomuki.com/",
       "source": "Srigomuki",
-      "category": "Lab Career Pages",
-      "published": "Sat, 02 Jan 2027 05:10:24 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Business Development Executive — Ashwamedh",
-      "link": "https://ashwamedh.net/careers/",
-      "source": "Ashwamedh",
-      "category": "Lab Career Pages",
-      "published": "Sat, 02 Jan 2027 05:10:24 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Techno-Commercial Manager – Single Point of Contact — Ashwamedh",
-      "link": "https://ashwamedh.net/careers/",
-      "source": "Ashwamedh",
       "category": "Lab Career Pages",
       "published": "Sat, 02 Jan 2027 05:10:24 GMT",
       "location": "India"
@@ -187,76 +259,28 @@
       "location": "India"
     },
     {
-      "title": "Openings currently listed — Bureau of Indian Standards (BIS)",
-      "link": "https://www.bis.gov.in/career-opportunities/?lang=en",
-      "source": "Bureau of Indian Standards (BIS)",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:08:05 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NIFTEM",
-      "link": "https://niftem.ac.in/career/jobs?tab=openings",
-      "source": "NIFTEM",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:08:00 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — CFTRI (CSIR)",
-      "link": "https://recruitment.cftri.res.in/",
-      "source": "CFTRI (CSIR)",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:58 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — NDDB",
-      "link": "http://careers.nddb.coop/SitePages/Career-Opportunities-Jobs.aspx",
-      "source": "NDDB",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:54 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — APEDA",
-      "link": "https://apeda.gov.in/recruitment-appointment",
-      "source": "APEDA",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:46 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — MPEDA",
-      "link": "https://mpeda.gov.in/?page_id=1155",
-      "source": "MPEDA",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:43 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Tea Board India",
-      "link": "https://www.teaboard.gov.in/TEABOARDPAGE/MTQ=",
-      "source": "Tea Board India",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:40 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Openings currently listed — Spices Board India",
-      "link": "https://www.indianspices.com/opportunities.html",
-      "source": "Spices Board India",
-      "category": "Govt Jobs",
-      "published": "Sat, 02 Jan 2027 05:07:38 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Environmental Microbiology jobs in India",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEU5ZVM5OFhsSlphNUx5SlpDQTZBOUJNMmR6MzFfYVg4Z3JTeF9LQnZOc19jSnhHQkdrNzdXcUtHQjlpWnJ3VWFTaWt1ZldOSUVXM05CbUJpa25hV3JsZE92NFRLTFM0UndDRG0zRkRtMWl2cURNSUowSjB1aVlNQ2dfNnRZclFD?oc=5",
+      "title": "Qc Lab Chemist jobs in Dhanbad",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zUWVicjktWmtmQ2I1NzR2LU16M2lPVm1HOWk5dkZjVEpGWnZqWnNYS0xLTnpueFlNeVdhd3VqSlBjX1RSLVJGMk50QjlJNTE3SEVKZVR3UWt0bGFRbmxIREsybko3cFVidDlob2g0SWkzS2s?oc=5",
       "source": "shine.com",
       "category": "Job Portals",
-      "published": "Sat, 02 Jan 2027 00:26:22 GMT",
-      "location": "India"
+      "published": "Fri, 01 Jan 2027 23:53:44 GMT",
+      "location": "Dhanbad"
+    },
+    {
+      "title": "57 Environmental Microbiology Jobs in New Delhi - Environmental Microbiology Job Vacancies in New Delhi - Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT2laVjdmdS1vRDhVX3ZSeWQweTliS2N6eXBIcWVVV0FNaUt4Zy1fUWVPbU9uZjhpN0kwRkRMVnE5N3Z2UjRWQ25HTUhwZnVqWWJ4Zk4tLWZRUUhwT3hVVTBvak1nWHVEYi1Ubl9YSmIxQWZfZEg3MThiRVBvbWZ5dWVENA?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Fri, 01 Jan 2027 21:42:24 GMT",
+      "location": "New Delhi"
+    },
+    {
+      "title": "Bio Chemistry / Food technologist / Chemical Graduates or similar background Job in Diksha Implements at Punjab",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdGN1UUl6VHM0ekNfcVV4N2NiQU43REo2aTBtdzhTZUlzVXUxTUo3NlNEQ21jTmdiV21tTTk2aVFING9qVl9EVjZyNEMwNS0zanVXQTFGa0o1bnVkV3BrVWYzY29TaC1yUDlhSjZEZnJXajlTZTRXbEpFM252a1c1eUpQb0xFUk5aalBtQkR4UjFtQWtHSTZVS2plN1JCN1NCc2o3czlLTTNfYnFKWEFBS1p6YkxDNnBXN1l4YnQ5SDhqel9i?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Fri, 01 Jan 2027 16:49:32 GMT",
+      "location": "Punjab"
     },
     {
       "title": "Openings currently listed — Itclabs",
@@ -363,14 +387,6 @@
       "location": "Noida"
     },
     {
-      "title": "Wtp Chemist jobs in azamgarh",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYnQ1azRyNGZKVUhqUWNHODhvbkRwdUhXUVhwU2t5QWNiR2FKWTZZcnRjX3hkRU1jN0JCVVRzaUFtSzVNSXd1TnA5bFVDelFlYzIxX01ncnNONlNYd05HaFF0M3NYN2dyYkVNdjBlcjVnS1RSdE9qVC1Bb0dBSGYxdW1Bdy13UWFSTXFsdldR?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Thu, 31 Dec 2026 13:11:51 GMT",
-      "location": "India"
-    },
-    {
       "title": "Lab Chemist- Kolkata Job in Sunshine Workforce Solutions at Kolkata",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMG1JV3dDUU1PY1B5akpndndxU3NhSTB6OW44emM0cE9WblhJNzJFTWdOODk3N21MbElReVZUQi1SdHpLYllVdkl5QWtULW5CcDFBY2M5NWthRHdlRDlyVTB2cFlRTTg3NTluOHBSSWpLNXJxMjl6c19jLW1uMC15eV91VXNmVEF6OEF0Zg?oc=5",
       "source": "shine.com",
@@ -441,14 +457,6 @@
       "category": "Job Portals",
       "published": "Wed, 30 Dec 2026 12:52:40 GMT",
       "location": "Panipat"
-    },
-    {
-      "title": "Medical Laboratory Technician jobs in Kolkata",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWdZbEtPbmdsU1E4OVJ0OV8zdHNXSUd1V00xQjJsRE8xVHItSFlSNllFZUQtaXk4NjdrN08tSlhHdGI4ajlyWl9KYkloZ1J6SmNhcHQ3aEQxbjFyZllwWnJicTFDcEUxU3NHMXJOZjVEM25sdzZ4R3F0TVMxd0w4NHF3NHJ1TWlUUE16LXhtYV9FLXhKVWJnSVE3RDg4THNXWVBqLQ?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Wed, 30 Dec 2026 12:41:03 GMT",
-      "location": "Kolkata"
     },
     {
       "title": "DSSSB Nursing Officer Recruitment 07/2026 Out for 1994 Vacancies, Apply Online from 7 January",
@@ -539,20 +547,20 @@
       "location": "Amritsar"
     },
     {
+      "title": "Trainee Microbiologist Job in Maat biotech Pvt ltd at Bhiwadi",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0lIcmkwN1ZPSlhTVlc5TXJuZmFvNDB2VnZVdlAwdHlQY3R5eGFGcjdEU3h5TDVzZjkwWDVLb19MSUFpcnNsalVkNnF4OU1SZUFvaVJTVlppYjZsSU5zbkV3WDBtUklsQVBsMEFKVlptLTlsanY4N2U0UmdrWVFVTkVsZ09jQQ?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Tue, 29 Dec 2026 17:54:52 GMT",
+      "location": "India"
+    },
+    {
       "title": "Production Manager & Quality Job in Cynosure Corporate Solutions at Chennai",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmFfWDd6US14SV9ueGNjV2ZzNV9FcWIwZE0tQ3FMVnNzMVBCVUpRZFl2UUFZTU82QmtNT3RLWUFUVWtyM0hMSnE4TTduWUQxS3J6cEJ5RjlULTVsd0M5bXpHNEQwWFBMbVZFZ2hkWV84M2p5QXZKSWdvRE02U0tKSElETU5fbDdCUVRIRGNSMUpUMVFUdVE?oc=5",
       "source": "shine.com",
       "category": "Job Portals",
       "published": "Tue, 29 Dec 2026 15:23:24 GMT",
       "location": "Chennai"
-    },
-    {
-      "title": "Trainee Microbiologist Job in Maat biotech Pvt ltd at Bhiwadi",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0lIcmkwN1ZPSlhTVlc5TXJuZmFvNDB2VnZVdlAwdHlQY3R5eGFGcjdEU3h5TDVzZjkwWDVLb19MSUFpcnNsalVkNnF4OU1SZUFvaVJTVlppYjZsSU5zbkV3WDBtUklsQVBsMEFKVlptLTlsanY4N2U0UmdrWVFVTkVsZ09jQQ?oc=5",
-      "source": "shine.com",
-      "category": "Job Portals",
-      "published": "Tue, 29 Dec 2026 13:21:22 GMT",
-      "location": "India"
     },
     {
       "title": "Microbiologist Job in UBIXA at Amravati",
@@ -577,14 +585,6 @@
       "category": "Job Portals",
       "published": "Tue, 29 Dec 2026 08:18:49 GMT",
       "location": "Noida"
-    },
-    {
-      "title": "Food Technologist at Cinnarolls — Nilambur, Kerala, India | LinkedIn Jobs",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1M2N01hOWRqMnZDSEdvWmNTVTBoVkFkYXBROE5CNDRiN3czbXd0MzVZcXZmQjBFRkRUOFlMUUJldmh5UnV5MXhSU0gtaGYtNDdCQmRPU2czRWFNM2FEM1JybXc5M2V2QjRna0lQNjRFdlpBZ1JUZlEyZ1hCTW5ocG1n?oc=5",
-      "source": "LinkedIn India",
-      "category": "LinkedIn",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
-      "location": "Kerala"
     },
     {
       "title": "Soil Laboratory Technician / Engineer Job in TEST 2 BUILD PVT LTD at Andhra Pradesh",
@@ -627,19 +627,11 @@
       "location": "Tamil Nadu"
     },
     {
-      "title": "FSSAI Recruitment 2026 – Apply Offline for 34 Joint Director, Senior Manager and More Posts",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZUd3S1AtMnliZ3F0bG9VRm54SnVuWE43SDNVczBWOXNMLUp1YkJVNU9BNnNuQjFLUHhXVnpuVVMzTkFWamxNS0YxNnVaVkZOSndrdGRCckxVRE5kS3ZIRWtpY1N5a0pQU2RwTXhRNnhRazlyTXRhTEVCeHhnczZhc1V5TXpKRVNkb3FkSGg5Tm1uX2ZGODk0V2MtS0pRMG9YQ2VUNF9EVmxvTmF1dHdLam0xVTlXajZaVUl5VXFZSjVSdGJMTWJsU2NFOW5sNDQ?oc=5",
-      "source": "FreeJobAlert.Com",
-      "category": "Govt Jobs",
-      "published": "Mon, 28 Dec 2026 12:12:57 GMT",
-      "location": "India"
-    },
-    {
-      "title": "Laboratory Technician Job in QIMA at Tiruppur – Shine.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDVJTG5wQ0NvOVdYeG5raXM2YnhEYnB4Mk95aDIyYWQ4YllrVU5wamNvb01fODRnZXlPNUkzWEFNdVJPa0hxV1pXdEltYUt5T1FHV2VPeUd5c2pfR2FmN0huTTBGbHJDZVQycXo0WF8wVnV0SndqU1pKd2t2YmhfNUpiREpHSDcya01oaGxjNWIxZ1gzYVEyOHpVVlY?oc=5",
+      "title": "Laboratory Technician Job in QIMA at Tiruppur",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53WFlJVERLVmttNGo5UjUwX1p3M0NBX1hpNHlVY3NNMDJsVlhfaHF2U1o0ZTRnTWpoX2RfOUlGa3lxQUhXc2JPVnZBTmp3UUljMWZycEJQYU92d2I2cGpKcGJna0Q5WV9nRGsxTXVaMA?oc=5",
       "source": "shine.com",
       "category": "Job Portals",
-      "published": "Mon, 28 Dec 2026 10:17:50 GMT",
+      "published": "Mon, 28 Dec 2026 10:17:49 GMT",
       "location": "Tiruppur"
     },
     {
@@ -673,14 +665,6 @@
       "category": "Job Portals",
       "published": "Sat, 26 Dec 2026 12:22:04 GMT",
       "location": "Gurgaon"
-    },
-    {
-      "title": "Page 45 - Science Laboratory Jobs - 6813 Science Laboratory Job Vacancies In December 2026",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNZkM3RzVFNHVCTWQxSnAwY0liMFZVTThLYm9JdXdnYjdHdEZ6WFI0dVk5aWFUTHZXTjEzSmtsTU85c3B4LUNDcXNGRVIybmdpZkhNbXR1OGtKVzZJamc?oc=5",
-      "source": "Naukri.com",
-      "category": "Job Portals",
-      "published": "Sat, 26 Dec 2026 12:04:16 GMT",
-      "location": "India"
     },
     {
       "title": "Openings currently listed — Bureau Veritas",
@@ -811,14 +795,6 @@
       "location": "India"
     },
     {
-      "title": "Food Coordinator jobs in Meerut",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ORkJEU3c4ckRleGdseEp6MXhncWpDQ0Z6RlNSSHJPclJZQXBoY0VKYUswaDFNZXhwUzhaYnVOZkE1a3NTeXBBUnNKVENQejdhYWNfdloydms3d2Z6Q0ZoUGNELUc?oc=5",
-      "source": "Naukri.com",
-      "category": "Job Portals",
-      "published": "Thu, 24 Dec 2026 17:34:03 GMT",
-      "location": "Meerut"
-    },
-    {
       "title": "📢 COMING SOON | FACULTY RECRUITMENT 2027 Ready to build, research, teach and lead? The Regional Centre for Biotechnology (RCB), Faridabad, invites accomplished researchers and academicians to explore exciting faculty opportunities in diverse a",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmtPWEZxcm5kZ0pTVTA0ajJLQmpvZmhpUEFULTBKNElyZlV3U2RyWFhoeWowQ1pHY2s1YWpnaDZfbnFLaDBVSUxVOTJlTXB1S21fZHRoSDlfV1NFb3NxQzdFY2toVWVPMHVQSU1hZUIxNWhVOVVuRmRTSFVTTUM5SGVDWEtEOUFXU0tyX2xRek5XVVdoaHN6RkYwU240Qjk5azFReUR6and0WVgtMG40eGc0b1hUVGREd25VaU9MVFRJb05sbTlzT0hUNEFoQU1Q?oc=5",
       "source": "LinkedIn",
@@ -833,14 +809,6 @@
       "category": "Job Portals",
       "published": "Thu, 24 Dec 2026 08:47:53 GMT",
       "location": "Jaipur"
-    },
-    {
-      "title": "Page 24 - Botany Laboratory Jobs - 6741 Botany Laboratory Job Vacancies In December 2026",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FdHBvSHpQUlo3UW1xMWIxMk5HbjIxYkpVRC1qNEVNOFVkSGpKWlpCandzQUtKRjR6Rzk2c1VVclg0OXF2OVVLSnpPUWRDMUFEYkJwV0I3S2wxYXdH?oc=5",
-      "source": "Naukri.com",
-      "category": "Job Portals",
-      "published": "Thu, 24 Dec 2026 02:53:58 GMT",
-      "location": "India"
     },
     {
       "title": "Careers – Lab Jobs: QC Chemist, Microbiologist | Accurate Lab — Accuratelaboratory",
@@ -905,6 +873,14 @@
       "category": "Job Portals",
       "published": "Wed, 23 Dec 2026 08:00:00 GMT",
       "location": "Guwahati"
+    },
+    {
+      "title": "FCI Recruitment 2027: Notification, Vacancy, Eligibility and Apply Online",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IUFhmUVE3bC0xcUFXOE0waFhCck9uU1d3Ym1FaTlsU3NuV1dOZ3NrNGNyZnA1bzNQR09VcFhJT1hrYUlhajVIR29SRkhSTlhxWi1KY0hyZ2JTcElES0ZLZXJvSHluaDVOQ053?oc=5",
+      "source": "Careers360",
+      "category": "Govt Jobs",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "location": "India"
     },
     {
       "title": "Lab Chemist - Protein, Moisture, Acidity Job in DAIRY CRAFT (INDIA) PRIVATE LIMITED at All India",
@@ -1195,12 +1171,36 @@
       "location": "Bareilly"
     },
     {
+      "title": "Food Lab Jobs in Greater Kolkata Area (97 Open Roles)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTFJ0UjFvRjJzUWxwTEdpRTJrSXJxaFFTQk12enZ3Sy1KeUE1bE12RmRxZ1FVUldyU3d3b1JMZmZRS0lkQlZZVTc4Ql9WVnJ1cnNsNlF2b0VYV1F4dmVLc2pLNU9RYkFRNlJMQnB6Y3o?oc=5",
+      "source": "LinkedIn India",
+      "category": "LinkedIn",
+      "published": "Wed, 09 Dec 2026 06:22:11 GMT",
+      "location": "Kolkata"
+    },
+    {
       "title": "FCI Recruitment 2026 for 33,566 Expected Vacancies, Check Eligibility and Exam Details",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0X2w5TEhTVUVGX2k1SDkwNTZrSUZwVVJQUVotWW0wcWlRU3pYZWZOQzY4Y2tzeXZ3ZFVmTk1LVWRXc1BQS1B3Z1BsdnRPTTBMelVPLVk1T1BGUmpDbk1z?oc=5",
       "source": "Adda247",
       "category": "Govt Jobs",
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "location": "India"
+    },
+    {
+      "title": "QA/QC Chemist Job in Vijay industries at Pithampur",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhaElDa3VpMTEwWTQ4cm5GMVpidnM1M0Rlc1VMVzlvOGdnaUw1Ukc4QVREX0tTOEVPTTRQb3ZOeUVrcjBwNzBnQndYdUlQOEpSMlBvb2x6QmZVSEZFMGRiZndGWmJJMDBQSVJBWkc4U2xadTM0?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "location": "India"
+    },
+    {
+      "title": "Laboratory Assistant/Technician Sample Preparation Overnight role Job in Eurofins Genomics at All India",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXJSbHhwZU1nWW1rUzNrbUJsWTNWY0I2YUdSUnFlTDBiTzlleW1aZFNMUFJWVVZzazhVT2lzb3BGYk03ZE1HNGNFbk1VTUdGbHJ1UG8xOE9MZ0J0TVBxOVZPeVZMYW81SnRkcHhUUEQzYlZQdWxYYlEwLXZELU5UemZoeWhnTFpzTFFKUjJQY3p3ZGRtNmNXdWlrd0ZkWFg1U1U5NHFiNWZ4WnpJNWsxUmRfQnRkSllDQkJz?oc=5",
+      "source": "shine.com",
+      "category": "Job Portals",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "location": "All India"
     }
   ]
 }
